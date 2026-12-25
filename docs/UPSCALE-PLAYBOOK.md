@@ -5,6 +5,8 @@ EDITING-PLAYBOOK.md where they conflict. Client ad results take priority over bo
 
 Status: **Untested** = taken from a reference, not yet proven in our ads.
 
+Shot list to send clients before a job: [CLIENT-FILMING-GUIDE.md](CLIENT-FILMING-GUIDE.md).
+
 ## 1. Ad hooks for contractors (Untested)
 Source: @thejohncameron reel, saved Dec 2026. Wording below is adapted, not copied.
 
@@ -60,6 +62,35 @@ Source: @ideabro.studio and @subhangfx82 reels. Names and timing only; sounds no
 - Prefer real job sound (saw, trowel, nail gun, sweep) over any effect.
 - Do not use: glitch, bitcrush, data stutter, sparkle, sound on every word.
 - Only use sounds with a license covering client ads. Never lift audio from a reel.
+
+## 6. Offer structure (Untested)
+Source: @thejohncameron reel, saved Dec 2026. Wording adapted.
+
+"We're offering [neighborhood] homeowners [offer], so you can [feeling].
+If we don't [promise], [what it costs us]."
+
+- The offer answers the homeowner's biggest worry: on time, on budget, design, warranty.
+- The client approves the exact wording before anyone films it.
+- Put any guarantee in the contract, with exclusions such as change orders,
+  hidden damage, weather and permit or material delays.
+- Cap the payout. The reel's example, 20% of project cost, could exceed a job's profit.
+- State the main conditions in the ad or on the page it links to.
+
+## 7. Meta ad checks before launch
+- **Housing category (unconfirmed).** Marketing guides say contractor repair and
+  remodel ads fall under Meta's Housing Special Ad Category. We have not read that
+  in Meta's own text. Declare Housing unless Ads Manager's description of the
+  category shows the ad falls outside it.
+- If declared, expect no ZIP targeting, a 15-mile minimum radius in the US, and no
+  age or gender targeting. Confirm the limits in Ads Manager.
+- Naming a neighborhood in the ad is not the same as targeting it.
+- Do not assert or imply a viewer's personal attributes, including financial
+  status: no "wealthy homeowners" or "can't afford a new roof?".
+- Lead forms need a working privacy policy link.
+- No fake or AI-made testimonials. US FTC rule, in effect since October 21, 2024.
+- Promise only what the client can prove, with its conditions.
+- Before and after: real, same job, matched angle. We found no Meta rule against
+  remodel before/afters; the published limit we found concerns health and appearance.
 
 ## Parked: not editing rules
 - Website idea: pages that answer customer problems (@deanofseo).
