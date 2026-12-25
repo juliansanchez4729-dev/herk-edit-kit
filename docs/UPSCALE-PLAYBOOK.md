@@ -1,0 +1,66 @@
+# Upscale Marketing playbook
+
+House rules for local contractor videos. These take priority over Nate's
+EDITING-PLAYBOOK.md where they conflict. Client ad results take priority over both.
+
+Status: **Untested** = taken from a reference, not yet proven in our ads.
+
+## 1. Ad hooks for contractors (Untested)
+Source: @thejohncameron reel, saved Dec 2026. Wording below is adapted, not copied.
+
+| Hook | Say in the first 3 seconds | Footage to show | Needs before use |
+|---|---|---|---|
+| Direct offer | City + offer + real deadline | Best finished job | An offer the client will honor |
+| Promise | Before to after, in a time frame | Before/after of the same job | Proof of the usual timeline |
+| Problem/solution | Name one visible problem | Close-up of that problem | Footage of the real problem |
+| Secret | A question homeowners forget to ask | Owner talking on site | A real answer, paid off in the video |
+| Story | One homeowner's problem | Walkthrough of the finished job | Homeowner permission |
+
+- Start with direct offer and problem/solution. Test the others after.
+- Test hooks on the same body and CTA, so the hook is the only change.
+- Judge on cost per qualified lead, not views.
+- Never invent a deadline, timeline, discount or customer story.
+
+## 2. Teaching layout: visual on top, speaker below (Untested)
+Source: @deanofseo reel. Extends the existing split layout.
+
+- Keep one headline on screen that names the cost of the problem.
+- Draw or build the visual as the words are spoken, one idea at a time.
+- Tell one specific customer's situation, not general advice.
+- Use for education videos (cost, warning signs, mistakes), not project showcases.
+- Prefer real job photos over drawings when they exist.
+- Keep the headline below Instagram's top bar. The reference's headline sits right against it.
+
+## 3. Blurred list reveal (Untested)
+Source: @thejohncameron reel. Agrees with the existing "show all items early, blurred" rule.
+
+- Show the whole list blurred, then sharpen and highlight each item as it is named.
+- Use for lists of 3 to 5. Text must be readable on a phone.
+
+## 4. Show the thing changing (Untested)
+Source: @abouautomates reel.
+
+- State what it is and who it is for in the first line and on screen.
+- Then demonstrate it changing, instead of describing it.
+- For contractors: slider or matched-angle before/after, or the build going together.
+- Fill the frame with the subject. In the reference it fills under a third of the screen.
+
+## 5. Sound effects mapped to actions (Untested)
+Source: @ideabro.studio and @subhangfx82 reels. Names and timing only; sounds not auditioned.
+
+| On-screen action | Sound type |
+|---|---|
+| Underline or circle drawn | Marker or pencil |
+| Checkmark | Short pencil tick |
+| Key word lands | Soft low thump, sparingly |
+| Text or panel slides | Soft swish |
+| Before/after reveal | Short low rise, then a soft hit, once per video |
+| Logo at the end | One warm tone |
+
+- Prefer real job sound (saw, trowel, nail gun, sweep) over any effect.
+- Do not use: glitch, bitcrush, data stutter, sparkle, sound on every word.
+- Only use sounds with a license covering client ads. Never lift audio from a reel.
+
+## Parked: not editing rules
+- Website idea: pages that answer customer problems (@deanofseo).
+- Website idea: quote form that builds the kitchen as you answer (@abouautomates).

@@ -14,6 +14,9 @@ document loading defaults. Work locally unless the user requests subagents.
 
 ## Start and route
 
+Before planning any client edit, read `docs/UPSCALE-PLAYBOOK.md`. Its rules for
+local contractor videos take priority over `docs/EDITING-PLAYBOOK.md`.
+
 Read `README.md` for installation and `docs/WORKFLOW.md` for a complete edit.
 Use `edit-video` to coordinate transcription, cuts, design, and verification.
 For one stage, load the matching local skill:
