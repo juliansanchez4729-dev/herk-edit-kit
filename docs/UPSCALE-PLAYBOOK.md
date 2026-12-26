@@ -92,6 +92,35 @@ If we don't [promise], [what it costs us]."
 - Before and after: real, same job, matched angle. We found no Meta rule against
   remodel before/afters; the published limit we found concerns health and appearance.
 
+## 8. "Stop doing this" and product demo reels (Untested)
+Source: @mattxwebb, eight public reels, reviewed Dec 26, 2026. For Upscale's own
+reels to contractors. Wording is adapted, not copied.
+
+His view counts are uneven: about 522K, 60K, 34K and 7K on the four his site
+features, and roughly 900 to 10K on the latest five. One hit does not prove the format.
+
+**Format A: stop doing this (his 522K reel, 31 seconds)**
+
+| Beat | What happens |
+|---|---|
+| 0 to 2s | A direct order about something the viewer already has, also shown as text |
+| 2 to 6s | What it costs them |
+| 6 to 15s | "Yours probably looks like this", with the bad version on screen |
+| 15 to 17s | One word names the problem, alone on screen |
+| 17 to 25s | The fixed version, shown working |
+| End | One ask: send a DM |
+
+**Format B: phone in hand (his 60K reel, 51 seconds)**
+- "I made a website for a [trade]. Here is what most don't have." Then scroll the real
+  site on a real phone and give the reason for each part, not only the feature.
+- Needs no editing beyond captions. Film it over a desk with one lamp.
+
+**Rules for ours**
+- One point per reel. State it by second 2. One ask at the end.
+- Label samples as samples. Do not say "a client's site" about a preview.
+- He puts "3x more enquiries" on screen with no source. We show a number only when
+  we can show where it came from.
+
 ## Parked: not editing rules
 - Website idea: pages that answer customer problems (@deanofseo).
 - Website idea: quote form that builds the kitchen as you answer (@abouautomates).
